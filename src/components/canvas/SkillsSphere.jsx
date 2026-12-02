@@ -12,11 +12,18 @@ import {
     SiReact, SiTailwindcss, SiBootstrap, SiMui, SiVite,
     SiAwslambda,
     SiExpress, SiCloudinary, SiVercel, SiKubernetes,
-    SiJhipster, SiJsonwebtokens, SiClerk, SiKeycloak
+    SiJhipster, SiJsonwebtokens, SiClerk, SiKeycloak,
+    SiTypescript,
+    SiNestjs,
+    SiAngular,
+    SiRender,
+    SiNetlify,
+    SiMinio
 } from "react-icons/si";
 import { DiMsqlServer } from "react-icons/di";
 import { FaJava, FaAws } from "react-icons/fa";
 import { FaNodeJs } from "react-icons/fa6";
+import { GrOracle } from "react-icons/gr";
 
 /* ================= TAG ================= */
 const Tag = ({ position, icon, name }) => {
@@ -106,29 +113,33 @@ const SkillsSphere = () => {
     const skills = useMemo(
         () => [
             { name: "Java", icon: <FaJava color={`${theme === 'dark' ? '#e06c00' : '#ea2d2e'}`} /> },
+            { name: "TypeScript", icon: <SiTypescript color="#2f74c0"/> },
             { name: "Spring", icon: <SiSpring color={`${theme === 'dark' ? "#6db33f" : "#6cb52d"}`} /> },
             { name: "Spring Boot", icon: <SiSpringboot color={`${theme === 'dark' ? "#6db33f" : "#6cb52d"}`} /> },
             { name: "Node.js", icon: <FaNodeJs color='#417e38' /> },
-            { name: "ExpressJS", icon: <SiExpress color="" />, },
-            { name: "MongoDB", icon: <SiMongodb color={`${theme === 'dark' ? '#00ed64' : '#00a35c'}`} />, },
+            { name: "Express", icon: <SiExpress color="" />, },
+            { name: "NestJS", icon: <SiNestjs color="red" />, },
             { name: "React", icon: <SiReact color={`${theme === 'dark' ? '#58c4dc' : '#087ea4'}`} /> },
+            { name: "Angular", icon: <SiAngular color="red" /> },
             { name: "Vite", icon: <SiVite color={`${theme === 'dark' ? "#fdc700" : "#9754ff"}`} /> },
             { name: "Tailwindcss", icon: <SiTailwindcss color="#00bcff" /> },
-            // { name: "Material UI", icon: <SiMui color={`${theme === 'dark' ? '#0071e1' : '#0072e3'}`} /> },
-            { name: "Bootstrap", icon: <SiBootstrap color="#6f2cf5" /> },
             { name: "MySQL", icon: <SiMysql color={`${theme === 'dark' ? '#f29111' : '#00758f'}`} /> },
-            // { name: "SQL Server", icon: <DiMsqlServer color="red" /> },
+            { name: "MongoDB", icon: <SiMongodb color={`${theme === 'dark' ? '#00ed64' : '#00a35c'}`} />, },
+            { name: "PostgreSQL", icon: <SiPostgresql color="#3b82f6" /> },
+            { name: "Oracle", icon: <GrOracle color="red" /> },
+            { name: "Redis", icon: <SiRedis color="#ef4444" /> },
+            { name: "Kafka", icon: <SiApachekafka color="#94a3b8" /> },
             { name: "KeyCloak", icon: <SiKeycloak color="#1d63ed" /> },
-            { name: "Clerk", icon: <SiClerk color="#1d63ed" /> },
+            { name: "JWT", icon: <SiJsonwebtokens color="red" /> },
             { name: "Docker", icon: <SiDocker color="#1d63ed" /> },
-            // { name: "Kubernetes", icon: <SiKubernetes color="#1d63ed" /> },
             { name: "Vercel", icon: <SiVercel color={`${theme === 'dark' ? 'white' : 'black'}`} /> },
+            { name: "Render", icon: <SiRender color={`${theme === 'dark' ? 'white' : 'black'}`} /> },
+            { name: "Netlify", icon: <SiNetlify color={`${theme === 'dark' ? 'white' : '#05b7b5'}`} /> },
             { name: "Cloudinary", icon: <SiCloudinary color="#3448c5" /> },
-            // { name: "PostgreSQL", icon: <SiPostgresql color="#3b82f6" /> },
-            // { name: "Redis", icon: <SiRedis color="#ef4444" /> },
+            { name: "MinIO", icon: <SiMinio color="red" /> },
             // { name: "Elasticsearch", icon: <SiElasticsearch color="#eab308" /> },
             // { name: "Jenkins", icon: <SiJenkins color="#f87171" /> },
-            // { name: "Kafka", icon: <SiApachekafka color="#94a3b8" /> },
+            // { name: "Kubernetes", icon: <SiKubernetes color="#1d63ed" /> },
             // { name: "AWS", icon: <FaAws color="#f97316" /> },
             // { name: "Lambda", icon: <SiAwslambda color="#f97316" /> },
         ],

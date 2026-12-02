@@ -88,7 +88,6 @@ const Hero = () => {
 
     const socialIcons = {
         facebook: { icon: <FaFacebook />, color: "text-blue-500" },
-        twitter: { icon: <FaTwitter />, color: "text-blue-500" },
         linkedin: { icon: <FaLinkedin />, color: "text-blue-500", },
         youtube: { icon: <FaYoutube />, color: "text-red-500" },
         email: { icon: <FaEnvelope />, color: "text-yellow-400" },
