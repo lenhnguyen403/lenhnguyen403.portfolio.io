@@ -67,7 +67,7 @@ const Skills = () => {
     {
       title: "Mobile",
       skills: [
-        { name: "Dart", icon: <SiDart />, iconColor: "text-cyan-500" },
+        { name: "Dart", icon: <SiDart />, iconColor: "text-blue-500" },
         { name: "Flutter", icon: <SiFlutter />, iconColor: "text-cyan-500" },
       ],
     },
