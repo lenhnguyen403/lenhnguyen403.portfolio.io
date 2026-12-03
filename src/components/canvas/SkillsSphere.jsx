@@ -289,8 +289,8 @@ const SkillsSphere = () => {
       // { name: "Kubernetes", icon: <SiKubernetes color="#1d63ed" /> },
       // { name: "AWS", icon: <FaAws color="#f97316" /> },
       // { name: "Lambda", icon: <SiAwslambda color="#f97316" /> },
-      { name: "Dart", icon: <SiDart color="#41c3fe" /> },
-      { name: "Flutter", icon: <SiFlutter color={`{theme === 'dark' ? "#29b5f5" : "#015699"}`} /> },
+      { name: "Dart", icon: <SiDart color={`{theme === 'dark' ? "#29b5f5" : "#015699"}`} /> },
+      { name: "Flutter", icon: <SiFlutter color="#31b9f6" /> },
     ],
     [theme],
   );
