@@ -23,6 +23,7 @@ import {
   SiMinio,
   SiCloudinary,
   SiKeycloak,
+  SiDart, SiFlutter
 } from "react-icons/si";
 import { FaNodeJs } from "react-icons/fa6";
 import { BiLogoTypescript } from "react-icons/bi";
@@ -61,6 +62,13 @@ const Skills = () => {
         { name: "Node.js", icon: <FaNodeJs />, iconColor: "text-green-600" },
         { name: "Express", icon: <SiExpress />, iconColor: "text-slate-500" },
         { name: "NestJS", icon: <SiNestjs />, iconColor: "text-red-500" },
+      ],
+    },
+    {
+      title: "Mobile",
+      skills: [
+        { name: "Dart", icon: <SiDart />, iconColor: "text-cyan-500" },
+        { name: "Flutter", icon: <SiFlutter />, iconColor: "text-cyan-500" },
       ],
     },
     {
