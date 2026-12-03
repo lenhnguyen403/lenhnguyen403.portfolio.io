@@ -290,7 +290,7 @@ const SkillsSphere = () => {
       // { name: "AWS", icon: <FaAws color="#f97316" /> },
       // { name: "Lambda", icon: <SiAwslambda color="#f97316" /> },
       { name: "Dart", icon: <SiDart color="#41c3fe" /> },
-      { name: "Flutter", icon: <SiFlutter color="#21befe" /> },
+      { name: "Flutter", icon: <SiFlutter color={`{theme === 'dark' ? "#29b5f5" : "#015699"}`} /> },
     ],
     [theme],
   );
