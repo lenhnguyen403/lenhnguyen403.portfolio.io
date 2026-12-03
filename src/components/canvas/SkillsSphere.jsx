@@ -266,7 +266,7 @@ const SkillsSphere = () => {
       { name: "PostgreSQL", icon: <SiPostgresql color="#3b82f6" /> },
       { name: "Oracle", icon: <GrOracle color="red" /> },
       { name: "Redis", icon: <SiRedis color="#ef4444" /> },
-      { name: "Kafka", icon: <SiApachekafka color="#94a3b8" /> },
+      { name: "Kafka", icon: <SiApachekafka color={`${theme === 'dark' ? "#94a3b8" : '#000' }`}/> },
       { name: "KeyCloak", icon: <SiKeycloak color="#1d63ed" /> },
       { name: "JWT", icon: <SiJsonwebtokens color="red" /> },
       { name: "Docker", icon: <SiDocker color="#1d63ed" /> },
