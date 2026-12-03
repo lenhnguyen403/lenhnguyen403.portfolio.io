@@ -35,6 +35,7 @@ import {
   SiRender,
   SiNetlify,
   SiMinio,
+  SiDart, SiFlutter
 } from "react-icons/si";
 import { DiMsqlServer } from "react-icons/di";
 import { FaJava, FaAws } from "react-icons/fa";
@@ -288,6 +289,8 @@ const SkillsSphere = () => {
       // { name: "Kubernetes", icon: <SiKubernetes color="#1d63ed" /> },
       // { name: "AWS", icon: <FaAws color="#f97316" /> },
       // { name: "Lambda", icon: <SiAwslambda color="#f97316" /> },
+      { name: "Dart", icon: <SiDart color="blue" /> },
+      { name: "Flutter", icon: <SiFlutter color="blue" /> },
     ],
     [theme],
   );
